@@ -5,7 +5,7 @@
 [![License](https://img.shields.io/github/license/xiaokillua/skillforge)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
 
-[English README](README.md) | [中文教程](docs/TUTORIAL.zh-CN.md) | [兼容矩阵](docs/RUNTIME_COMPATIBILITY.zh-CN.md) | [首发手册](docs/LAUNCH_PLAYBOOK.zh-CN.md) | [发布文案](docs/LAUNCH_POSTS.zh-CN.md) | [报告样例](examples/SCRAPLING_REPORT.md) | [JSON 样例](examples/SCRAPLING_REPORT.json) | [贡献指南](CONTRIBUTING.md) | [安全策略](SECURITY.md) | [项目 Skill](skills/skillforge-repo-to-skill/SKILL.md)
+[English README](README.md) | [中文教程](docs/TUTORIAL.zh-CN.md) | [兼容矩阵](docs/RUNTIME_COMPATIBILITY.zh-CN.md) | [案例库](https://github.com/xiaokillua/skillforge-gallery) | [首发手册](docs/LAUNCH_PLAYBOOK.zh-CN.md) | [发布文案](docs/LAUNCH_POSTS.zh-CN.md) | [报告样例](examples/SCRAPLING_REPORT.md) | [JSON 样例](examples/SCRAPLING_REPORT.json) | [贡献指南](CONTRIBUTING.md) | [安全策略](SECURITY.md) | [项目 Skill](skills/skillforge-repo-to-skill/SKILL.md)
 
 SkillForge 可以把一个 GitHub 仓库编译成可移植的 agent skill，并导出成适合 Claude、Codex、GitHub Copilot、OpenClaw、Hermes 等环境使用的结构。
 
@@ -74,6 +74,8 @@ SkillForge 会：
 
 完整说明见 [运行时兼容矩阵](docs/RUNTIME_COMPATIBILITY.zh-CN.md)。
 
+如果你想先看真实生成案例，可以打开 [SkillForge Gallery](https://github.com/xiaokillua/skillforge-gallery)。
+
 ## 首发资产
 
 - [Codex 示例](examples/CODEX_SHOWCASE.zh-CN.md)
@@ -83,6 +85,7 @@ SkillForge 会：
 - [OpenClaw 示例](examples/OPENCLAW_SHOWCASE.zh-CN.md)
 - [Markdown 报告样例](examples/SCRAPLING_REPORT.md)
 - [JSON 报告样例](examples/SCRAPLING_REPORT.json)
+- [SkillForge Gallery 案例库](https://github.com/xiaokillua/skillforge-gallery)
 - [首发发布手册](docs/LAUNCH_PLAYBOOK.zh-CN.md)
 - [可直接复制的发布文案](docs/LAUNCH_POSTS.zh-CN.md)
 

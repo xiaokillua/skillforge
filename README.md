@@ -5,7 +5,7 @@
 [![License](https://img.shields.io/github/license/xiaokillua/skillforge)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
 
-[中文说明](README.zh-CN.md) | [Tutorial](docs/TUTORIAL.md) | [Compatibility](docs/RUNTIME_COMPATIBILITY.md) | [Launch Playbook](docs/LAUNCH_PLAYBOOK.md) | [Launch Posts](docs/LAUNCH_POSTS.md) | [Sample Report](examples/SCRAPLING_REPORT.md) | [Sample JSON](examples/SCRAPLING_REPORT.json) | [Contributing](CONTRIBUTING.md) | [Security](SECURITY.md) | [Project skill](skills/skillforge-repo-to-skill/SKILL.md)
+[中文说明](README.zh-CN.md) | [Tutorial](docs/TUTORIAL.md) | [Compatibility](docs/RUNTIME_COMPATIBILITY.md) | [Gallery](https://github.com/xiaokillua/skillforge-gallery) | [Launch Playbook](docs/LAUNCH_PLAYBOOK.md) | [Launch Posts](docs/LAUNCH_POSTS.md) | [Sample Report](examples/SCRAPLING_REPORT.md) | [Sample JSON](examples/SCRAPLING_REPORT.json) | [Contributing](CONTRIBUTING.md) | [Security](SECURITY.md) | [Project skill](skills/skillforge-repo-to-skill/SKILL.md)
 
 SkillForge compiles a GitHub repository into an audited, portable agent skill that works across Claude, Codex, GitHub Copilot, OpenClaw, Hermes, and other Agent Skills compatible runtimes.
 
@@ -75,6 +75,8 @@ Validated on `2026-06-12` with SkillForge `v0.3.0`.
 
 See the full matrix in [Runtime Compatibility](docs/RUNTIME_COMPATIBILITY.md).
 
+Want to inspect real generated examples first? See [SkillForge Gallery](https://github.com/xiaokillua/skillforge-gallery).
+
 ## Launch Assets
 
 - [Codex Showcase](examples/CODEX_SHOWCASE.md)
@@ -84,6 +86,7 @@ See the full matrix in [Runtime Compatibility](docs/RUNTIME_COMPATIBILITY.md).
 - [OpenClaw Showcase](examples/OPENCLAW_SHOWCASE.md)
 - [Sample markdown report](examples/SCRAPLING_REPORT.md)
 - [Sample JSON report](examples/SCRAPLING_REPORT.json)
+- [SkillForge Gallery](https://github.com/xiaokillua/skillforge-gallery)
 - [Launch playbook](docs/LAUNCH_PLAYBOOK.md)
 - [Launch posts](docs/LAUNCH_POSTS.md)
 
