@@ -173,4 +173,4 @@ Typical locations:
 
 ## Support SkillForge
 
-If SkillForge is useful in your workflow, you can [make a one-time contribution on Ko-fi](https://ko-fi.com/templatepilotco/?hidefeed=true&widget=true&embed=true) to help maintain the project. The Ko-fi page lists Template Pilot Co. as the recipient.
+To make an optional contribution toward maintenance, open [Template Pilot Co. on Ko-fi](https://ko-fi.com/templatepilotco/?hidefeed=true&widget=true&embed=true) and select **One time** before entering an amount.
