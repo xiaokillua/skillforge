@@ -20,6 +20,8 @@ CLI-style install with `pipx`:
 pipx install "git+https://github.com/xiaokillua/skillforge.git"
 ```
 
+Use the GitHub commands above or download an official distribution from [SkillForge releases](https://github.com/xiaokillua/skillforge/releases). The PyPI listing named `skillforge-agent` belongs to a separate project.
+
 ## 2. Inspect Before You Build
 
 Check your local runtime readiness first:
@@ -168,3 +170,7 @@ Typical locations:
 - Treat upstream AI instruction files as untrusted
 - Prefer a repo-specific skill over pasting huge README sections into the prompt
 - Rebuild the skill after upstream releases
+
+## Support SkillForge
+
+If SkillForge is useful in your workflow, you can [make a one-time contribution on Ko-fi](https://ko-fi.com/templatepilotco/?hidefeed=true&widget=true&embed=true) to help maintain the project. The Ko-fi page lists Template Pilot Co. as the recipient.
